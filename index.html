@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Buscador de información pública y profesional.">
+  <title>GLOBAL FINDER</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brandmark">◎</div>
+      <div><p class="eyebrow">BUSCADOR INTERNACIONAL</p><h1>GLOBAL <span>FINDER</span></h1></div>
+      <div class="status"><i></i> EN LÍNEA</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">EXPLORA FUENTES ABIERTAS</p>
+      <h2>Encuentra información<br><em>pública</em> en todo el mundo.</h2>
+      <p class="intro">Busca perfiles profesionales, páginas públicas y negocios. Los resultados se abren en buscadores externos; no accedemos a bases privadas ni revelamos domicilios particulares.</p>
+    </section>
+
+    <section class="panel" aria-label="Formulario de búsqueda">
+      <label for="person">Nombre o palabras clave</label>
+      <input id="person" type="search" placeholder="Ej. Juan Pérez" autocomplete="off">
+      <div class="two">
+        <div><label for="country">País</label>
+          <select id="country">
+            <option value="">Cualquier país</option><option>México</option><option>Estados Unidos</option>
+            <option>Canadá</option><option>España</option><option>Colombia</option>
+            <option>Argentina</option><option>Nicaragua</option><option>Reino Unido</option>
+            <option>Otro país</option>
+          </select>
+        </div>
+        <div><label for="city">Ciudad (opcional)</label><input id="city" placeholder="Ej. Culiacán"></div>
+      </div>
+      <label>Tipo de información pública</label>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="kind" value="professional" checked><span>Perfiles profesionales</span></label>
+        <label class="choice"><input type="radio" name="kind" value="public"><span>Páginas públicas</span></label>
+        <label class="choice"><input type="radio" name="kind" value="business"><span>Negocios y domicilios comerciales</span></label>
+      </div>
+      <button id="searchBtn">BUSCAR EN LA WEB <b>↗</b></button>
+      <p id="notice" class="notice" role="status">Escribe un nombre para comenzar.</p>
+    </section>
+
+    <section class="results">
+      <div class="section-head"><h3>FUENTES PARA CONSULTAR</h3><span>WEB ABIERTA</span></div>
+      <div class="source-grid">
+        <a class="source" href="https://www.google.com/" target="_blank" rel="noopener"><b>G</b><span>Google</span><small>Buscador general ↗</small></a>
+        <a class="source" href="https://www.linkedin.com/" target="_blank" rel="noopener"><b>in</b><span>LinkedIn</span><small>Perfiles profesionales ↗</small></a>
+        <a class="source" href="https://www.facebook.com/" target="_blank" rel="noopener"><b>f</b><span>Facebook</span><small>Páginas públicas ↗</small></a>
+        <a class="source" href="https://www.openstreetmap.org/" target="_blank" rel="noopener"><b>⌖</b><span>OpenStreetMap</span><small>Lugares y negocios ↗</small></a>
+      </div>
+    </section>
+
+    <footer>GLOBAL FINDER · PROTOTIPO 1.0<br><small>Respeta la privacidad y las leyes aplicables. No uses esta herramienta para acosar, vigilar o localizar domicilios privados.</small></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
