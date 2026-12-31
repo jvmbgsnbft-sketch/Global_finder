@@ -1,30 +1,24 @@
-# GLOBAL FINDER
+# Global_finder
 
-Prototipo web instalable (PWA) en español para buscar información pública.
+Prototipo web en español para consultar información disponible en fuentes abiertas.
 
-## Qué hace
-- Busca por nombre y palabras clave en la web.
-- Permite añadir país y ciudad para acotar resultados.
-- Abre una búsqueda externa en Google para perfiles profesionales, páginas públicas o negocios/direcciones comerciales.
-- Puede instalarse en iPhone desde Safari cuando está publicado mediante HTTPS.
+## Funciones
+- Búsqueda por nombre, empresa o palabras clave.
+- Filtros opcionales por país y ciudad.
+- Categorías: perfiles profesionales, páginas/menciones públicas y negocios.
+- Abre una consulta en Google; el usuario revisa los resultados y la fuente original.
+- Diseño adaptable a iPhone y escritorio.
+- Manifiesto PWA y caché básica para recursos de la aplicación.
 
-## Privacidad y límites
-Este prototipo **no** accede a bases de datos privadas, no identifica de forma garantizada a una persona y no obtiene domicilios residenciales privados. Solo facilita consultas a fuentes abiertas. No debe utilizarse para acosar, vigilar ni localizar a alguien sin autorización.
+## Límites
+Esta versión no tiene un motor de búsqueda propio ni acceso a bases de datos privadas. No garantiza la identidad de una persona ni obtiene domicilios residenciales, teléfonos privados o datos confidenciales. Los resultados dependen del buscador externo. Utiliza la herramienta de forma legal y respetuosa.
 
-## Publicar en GitHub
-1. Crea un repositorio nuevo en GitHub, por ejemplo `global-finder`.
-2. Descomprime este ZIP.
-3. Sube todos los archivos y carpetas de este proyecto a la raíz del repositorio.
-4. En GitHub abre **Settings → Pages**.
-5. En **Build and deployment**, elige **Deploy from a branch**.
-6. Selecciona `main` y `/ (root)`, y guarda.
-7. Espera a que GitHub Pages publique la dirección HTTPS.
+## Publicar en GitHub Pages
+1. Sube todos los archivos de esta carpeta a la raíz del repositorio.
+2. En GitHub, entra en **Configuración → Pages**.
+3. En **Compilación e implementación**, elige **Implementar desde una rama**.
+4. Selecciona la rama `principal` o `main` y la carpeta `/ (raíz)`.
+5. Guarda y espera a que GitHub Pages publique la dirección.
 
 ## Instalar en iPhone
-1. Abre la dirección publicada en Safari.
-2. Pulsa **Compartir**.
-3. Selecciona **Añadir a pantalla de inicio**.
-4. Pulsa **Añadir**.
-
-## Nota técnica
-Es una primera versión sin servidor ni API de búsqueda propia. Los resultados dependen del buscador externo. Para integrar proveedores de datos públicos en una versión posterior se necesitarían APIs legítimas, revisión de privacidad y límites de uso.
+Abre la página publicada en Safari, pulsa **Compartir → Añadir a pantalla de inicio**.
